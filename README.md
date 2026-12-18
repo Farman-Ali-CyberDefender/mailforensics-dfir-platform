@@ -2,22 +2,8 @@
 
 An open-source **Digital Forensics and Incident Response (DFIR)** web platform built with **Streamlit** for deep forensic analysis of `.eml` email files. It helps security analysts, SOC teams, and researchers extract headers, verify authentication mechanisms (**SPF, DKIM, DMARC**), trace IP routing hops, inspect URLs and attachments, detect phishing anomalies, calculate risk scores, and export forensic reports.
 
-**Institution:** Mehran University of Engineering and Technology (MUET), Jamshoro  
-**Submitted To:** Engr. Saqib Hussain
-
 ---
 
-## Team Members
-
-| Name | Roll Number |
-| :--- | :--- |
-| Bilawal Ali | `22BSCYS002` |
-| Farman Ali | `22BSCYS017` |
-| Abdul Raqeeb | `22BSCYS050` |
-
-**Original Repository Reference:** https://github.com/Bila-Ali/MailForensics-DFIR-Email-Analysis-Platform
-
----
 
 ## Objectives
 
